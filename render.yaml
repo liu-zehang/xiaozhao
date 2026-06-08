@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: xiaozhao
+    env: node
+    region: singapore
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: DEEPSEEK_API_KEY
+        sync: false
