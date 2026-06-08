@@ -1,0 +1,9 @@
+node_modules/
+data/
+*.bat
+ngrok.exe
+ngrok.zip
+generate-icon.js
+png-to-ico.js
+icon.ico
+.env
